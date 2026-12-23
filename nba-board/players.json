@@ -9516,7 +9516,20 @@
       "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5210941.png",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
       "photo_source": "https://www.espn.com/mens-college-basketball/player/_/id/5210941/davion-thompson",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Skilled, crafty left-handed point guard with great feel who balances shot-making with setting up teammates.",
+        "weaknesses": "Lacks elite size for the position.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/davion-thompson/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "f5b5dcb4a8a24f26173936886c74c6075d8aa7c0bb6f983ab7dcbab2c50ce35b",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -10017,7 +10030,20 @@
       "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5144572.png",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
       "photo_source": "https://www.espn.com/mens-college-basketball/player/_/id/5144572/toni-bryant",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Wiry, high-level athlete who plays above the rim and is very quick up and down the floor.",
+        "weaknesses": "Still raw and learning the game; the source names no specific skill concern.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/tony-bryant/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "d5ddef4d3b97ccae1d76dfe1558b47d5ee0d1b6fff827a2893d0f57f540a985e",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -10052,7 +10078,20 @@
       "movement": null,
       "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5325990.png",
       "photo_source": "https://www.espn.com/mens-college-basketball/player/_/id/5325990/ethan-brown",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Shot maker with a beautiful, accurate jumper from deep who moves the ball and takes good shots.",
+        "weaknesses": "Solid size, but not big by NBA standards.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/ethan-brown/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "ddb5e0128c9ad576bf48c9d870a8070a9453ad131e7aec5f528675ce17463186",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -10345,7 +10384,23 @@
       "weight": "252 lbs",
       "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2628/roster",
       "measurement_source_name": "ESPN",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Very strong, tough forward who bullies defenders inside, finishes well at the rim and offers defensive versatility.",
+        "weaknesses": "Tunnel vision out of the post; needs more passing, a quicker release with more three-point volume, and a firmer commitment to the defensive glass.",
+        "source": {
+          "name": "Ersin Demir \u00b7 Xavier Edmonds NBA Scouting Report (Sep 25, 2026)",
+          "url": "https://edemirnba.substack.com/p/xavier-edmonds-nba-scouting-report",
+          "sections": [
+            "Physical Profile",
+            "Defense",
+            "Offense",
+            "NBA Draft Projection"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "373ac68439a64feb77e08475eb756cb4ad804c839ad56303af853e3f27d522f4",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-09-15T02:27:48.422682+00:00",
@@ -10406,7 +10461,20 @@
       "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5075625.png",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
       "photo_source": "https://www.espn.com/mens-college-basketball/player/_/id/5075625/keyshawn-hall",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Strong, hard-working combo forward who rebounds well, can stretch the floor and finds teammates off the dribble.",
+        "weaknesses": "The report does not name a specific weakness.",
+        "source": {
+          "name": "NBA Draft Room \u00b7 written during his 2025\u201326 Auburn season",
+          "url": "https://nbadraftroom.com/keyshawn-hall/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "cbf74f27ab54fc63e93866c76c33d1f07cb2edde6543645b5a11bee8fd1e6dfd",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -10441,7 +10509,20 @@
       "movement": null,
       "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5312256.png",
       "photo_source": "https://www.espn.com/mens-college-basketball/player/_/id/5312256/brady-koehler",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Skilled 6-10 forward with shooting touch, plus the length and timing to protect the rim from the weak side.",
+        "weaknesses": "Needs more strength and more reliable shot creation against physical defenders.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/brady-koehler/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "b6f4a3dd50eb59c601f69abba80a706e4517e0a594d2d2b51320ca3c546894ce",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -10533,7 +10614,20 @@
       "coverage": 2,
       "source_total": 6,
       "movement": null,
-      "scouting": null,
+      "scouting": {
+        "strengths": "Strong, physical center who rebounds, defends, screens and runs to the rim, and holds his ground in the paint.",
+        "weaknesses": "Not very skilled with the ball; a developmental player whose scoring comes in the paint.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/mouhamed-faye/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "30b0b1f996c7e5c373b5b7b766601b85299452284639108f6dd0e85cb215216f",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -10984,7 +11078,20 @@
       "weight": "245 lbs",
       "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/194/roster",
       "measurement_source_name": "ESPN",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Powerful, high-motor forward who finishes above the rim, with upside as a rebounder and help-side shot blocker.",
+        "weaknesses": "Needs a more consistent three-pointer, a better handle and more ability to attack closeouts.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/amare-bynum/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "766aebde2ed12f0a97d265b1734f831d94f9fdfa725403b0c6b58f609e6832e2",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-11-09T04:56:22.086841+00:00",
@@ -11531,7 +11638,20 @@
       "coverage": 1,
       "source_total": 6,
       "movement": null,
-      "scouting": null,
+      "scouting": {
+        "strengths": "Wiry big wing who plays above the rim easily, with an improving outside shot and flashes of perimeter skill.",
+        "weaknesses": "Still very raw and skinny; ball control is shaky and the jumper can be wild.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/oscar-wembanyama/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "1411d9cd0a8ba95e45bc93f31045be52a76c5f71cb2e804f50b6b90555553a4d",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -11727,7 +11847,20 @@
       "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4895780.png",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
       "photo_source": "https://www.espn.com/mens-college-basketball/player/_/id/4895780/mo-dioubate",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Powerful, explosive athlete who rebounds, defends several positions, cuts well and does the dirty work.",
+        "weaknesses": "Perimeter game is still developing; a low-volume three-point shooter who is not yet a major threat.",
+        "source": {
+          "name": "NBA Draft Room",
+          "url": "https://nbadraftroom.com/mouhamed-dioubate/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "c10020e48aaf610ca870aa017dc22f4ca1eac9977c1d742b51680df2f338f081",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",
@@ -12059,7 +12192,20 @@
       "photo": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105643.png",
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png",
       "photo_source": "https://www.espn.com/mens-college-basketball/player/_/id/5105643/tre-white",
-      "scouting": null,
+      "scouting": {
+        "strengths": "Strong, bouncy wing with a quick, smooth shot who handles the ball well and holds up in the paint.",
+        "weaknesses": "Lacks quick feet and needs better lateral agility to defend NBA wings.",
+        "source": {
+          "name": "NBA Draft Room \u00b7 written before the 2026 draft",
+          "url": "https://nbadraftroom.com/tre-white/",
+          "sections": [
+            "Draft Notes"
+          ]
+        },
+        "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+        "evidence_hash": "f2a6c52a77d7ab15819b568db0501dfb0aebd60c95fd84847a6237a7139a59bb",
+        "status": "reviewed_summary"
+      },
       "history": [
         {
           "recorded_at": "2026-12-23T07:12:33.717434+00:00",

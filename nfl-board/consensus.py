@@ -5,6 +5,7 @@ import unicodedata
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from pathlib import Path
 from statistics import mean
 from bs4 import BeautifulSoup
 
@@ -27,7 +28,10 @@ def identity(name, school=""):
     name = ALIASES.get(name, name)
     return name + re.sub("[^a-z]", "", school.lower()) if name in {"jordanross", "jordanhall"} else name
 
+# Bucs Wire lists Kameryn Crawford at "Aubrun"; ESPN's roster, CBS and Rios have him at USC.
+SCHOOL_FIXES = {('kameryncrawford', 'Aubrun'): 'USC'}
 def record(name, position, school, rank, url):
+    school = SCHOOL_FIXES.get((identity(name), school.strip()), school)
     return dict(name=name.strip(), position={'DT':'DL','SAF':'S','DE':'EDGE','OC':'IOL','OG':'IOL'}.get(position.upper(),position.upper()), school=school.strip(), rank=int(rank), url=url)
 
 def parse(key, raw, url):
@@ -125,7 +129,11 @@ def fetch_all(previous):
             return {**(prior or dict(id=source[0],name=source[1],url=source[2],players=[],depth=0)), 'status':'stale' if prior else 'unavailable','error':str(exc),'checked_at':datetime.now(timezone.utc).isoformat()}
     with ThreadPoolExecutor(max_workers=len(SOURCES)) as pool:return list(pool.map(fetch,SOURCES))
 
-def aggregate(sources, previous):
+def staying_in_school():
+    """Players publicly reported as skipping this draft (returning.json, with sources)."""
+    return {identity(name, p['school']) for name, p in json.loads(Path(__file__).with_name('returning.json').read_text()).items()}
+
+def aggregate(sources, previous, excluded=frozenset()):
     active=[s for s in sources if s.get('players')]
     if len(active)<2:raise ValueError('At least two publisher boards required')
     old={identity(p['name'],p['school']):p for p in previous}
@@ -133,6 +141,7 @@ def aggregate(sources, previous):
     for source in active:
         for row in source['players']:
             ident=identity(row['name'],row['school'])
+            if ident in excluded: continue
             if ident not in merged:
                 prior=old.get(ident)
                 merged[ident]={**row,'id':prior['id'] if prior else ident, 'source_ranks':{}}

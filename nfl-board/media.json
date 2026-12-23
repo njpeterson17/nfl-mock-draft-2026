@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": 1798009863.7776508,
+  "updated": 1798012131.6229768,
   "players": {
     "jeremiah-smith": {
       "school": "Ohio State",
@@ -515,15 +515,6 @@
       "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/259/roster",
       "photo_source": "https://www.espn.com/college-football/player/_/id/5138451/luke-reynolds"
     },
-    "dante-moore": {
-      "school": "Oregon",
-      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/4870921.png",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-      "height": "6' 3\"",
-      "weight": "220 lbs",
-      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/roster",
-      "photo_source": "https://www.espn.com/college-football/player/_/id/4870921/dante-moore"
-    },
     "wyatt-young": {
       "school": "Oklahoma State",
       "photo": null,
@@ -740,24 +731,6 @@
       "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2294/roster",
       "photo_source": "https://www.espn.com/college-football/player/_/id/5067875/zach-lutmer"
     },
-    "lanorris-sellers": {
-      "school": "South Carolina",
-      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/4875127.png",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-      "height": "6' 3\"",
-      "weight": "238 lbs",
-      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2579/roster",
-      "photo_source": "https://www.espn.com/college-football/player/_/id/4875127/lanorris-sellers"
-    },
-    "julian-sayin": {
-      "school": "Ohio State",
-      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5079712.png",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-      "height": "6' 1\"",
-      "weight": "214 lbs",
-      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/194/roster",
-      "photo_source": "https://www.espn.com/college-football/player/_/id/5079712/julian-sayin"
-    },
     "isaac-brown": {
       "school": "Louisville",
       "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5079349.png",
@@ -883,15 +856,6 @@
       "weight": null,
       "measurement_source": null,
       "photo_source": null
-    },
-    "drake-lindsey": {
-      "school": "Minnesota",
-      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-      "height": "6' 5\"",
-      "weight": "230 lbs",
-      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/135/roster",
-      "photo_source": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
     },
     "mario-craver": {
       "school": "Texas A&M",
@@ -1088,7 +1052,8 @@
       "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
       "height": null,
       "weight": null,
-      "measurement_source": null
+      "measurement_source": null,
+      "photo_source": null
     },
     "cooperbarkate": {
       "school": "Miami",
@@ -1098,15 +1063,6 @@
       "weight": "195 lbs",
       "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/roster",
       "photo_source": "https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate"
-    },
-    "xavier-atkins": {
-      "school": "Auburn",
-      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5079309.png",
-      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-      "height": "6' 0\"",
-      "weight": "210 lbs",
-      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2/roster",
-      "photo_source": "https://www.espn.com/college-football/player/_/id/5079309/xavier-atkins"
     },
     "cadeuluave": {
       "school": "BYU",
@@ -1125,6 +1081,51 @@
       "weight": "210 lbs",
       "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/135/roster",
       "photo_source": "https://www.espn.com/college-football/player/_/id/4941011/john-nestor"
+    },
+    "lawsonluckie": {
+      "school": "Georgia",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/4870874.png",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+      "height": "6' 4\"",
+      "weight": "240 lbs",
+      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/roster",
+      "photo_source": "https://www.espn.com/college-football/player/_/id/4870874/lawson-luckie"
+    },
+    "suntarineperkins": {
+      "school": "Ole Miss",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/4870967.png",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+      "height": "6' 2\"",
+      "weight": "220 lbs",
+      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/145/roster",
+      "photo_source": "https://www.espn.com/college-football/player/_/id/4870967/suntarine-perkins"
+    },
+    "domnichols": {
+      "school": "Michigan",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5079636.png",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+      "height": "6' 5\"",
+      "weight": "245 lbs",
+      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/roster",
+      "photo_source": "https://www.espn.com/college-football/player/_/id/5079636/dom-nichols"
+    },
+    "kameryncrawford": {
+      "school": "USC",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/5132218.png",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+      "height": "6' 5\"",
+      "weight": "255 lbs",
+      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/30/roster",
+      "photo_source": "https://www.espn.com/college-football/player/_/id/5132218/kameryn-crawford"
+    },
+    "djmckinney": {
+      "school": "Notre Dame",
+      "photo": "https://a.espncdn.com/i/headshots/college-football/players/full/4707184.png",
+      "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+      "height": "6' 1\"",
+      "weight": "190 lbs",
+      "measurement_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/87/roster",
+      "photo_source": "https://www.espn.com/college-football/player/_/id/4707184/dj-mckinney"
     }
   }
 }

@@ -6,7 +6,7 @@ import urllib.request
 from datetime import datetime, timezone
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from consensus import fetch_all, aggregate
+from consensus import fetch_all, aggregate, staying_in_school
 from media import enrich
 from history import record_history
 
@@ -31,7 +31,7 @@ def refresh():
         if all('editorial_date' in s for s in old.get('sources', [])) and old.get('method') == 'consensus-v2' and time.time() - old.get('fetched_at', 0) < 3600:
             return record_history(old)
         sources = fetch_all(old.get('sources', []))
-        players = enrich(aggregate(sources, old.get('players', [])))
+        players = enrich(aggregate(sources, old.get('players', []), staying_in_school()))
         attach_scouting(players)
         data = dict(year=2027, method='consensus-v2', fetched_at=time.time(),
             updated=datetime.now(timezone.utc).isoformat(), players=players, sources=sources,

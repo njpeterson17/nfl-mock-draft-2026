@@ -7770,7 +7770,7 @@
       }
     },
     {
-      "recorded_at": "2026-12-23T07:11:06.499902+00:00",
+      "recorded_at": "2026-12-23T07:48:51.645931+00:00",
       "state": {
         "method": "consensus-v2",
         "sources": [
@@ -8549,18 +8549,8 @@
               "cbs": 39
             }
           },
-          "dante-moore": {
-            "rank": 58,
-            "source_ranks": {
-              "sporting": 5,
-              "bucs": 10,
-              "athlon": 13,
-              "rios": 70,
-              "cbs": 45
-            }
-          },
           "wyatt-young": {
-            "rank": 59,
+            "rank": 58,
             "source_ranks": {
               "sg": 38,
               "tankathon": 67,
@@ -8573,7 +8563,7 @@
             }
           },
           "jayden-maiava": {
-            "rank": 60,
+            "rank": 59,
             "source_ranks": {
               "sg": 82,
               "tankathon": 75,
@@ -8586,7 +8576,7 @@
             }
           },
           "zereouewilliams": {
-            "rank": 61,
+            "rank": 60,
             "source_ranks": {
               "sg": 88,
               "tankathon": 15,
@@ -8597,7 +8587,7 @@
             }
           },
           "anthonie-knapp": {
-            "rank": 62,
+            "rank": 61,
             "source_ranks": {
               "sg": 62,
               "tankathon": 43,
@@ -8611,7 +8601,7 @@
             }
           },
           "vicari-swain": {
-            "rank": 63,
+            "rank": 62,
             "source_ranks": {
               "sg": 174,
               "tankathon": 69,
@@ -8624,7 +8614,7 @@
             }
           },
           "deucealexander": {
-            "rank": 64,
+            "rank": 63,
             "source_ranks": {
               "sg": 95,
               "tankathon": 54,
@@ -8636,7 +8626,7 @@
             }
           },
           "tavion-gadson": {
-            "rank": 65,
+            "rank": 64,
             "source_ranks": {
               "sg": 210,
               "tankathon": 82,
@@ -8649,7 +8639,7 @@
             }
           },
           "john-henry-daley": {
-            "rank": 66,
+            "rank": 65,
             "source_ranks": {
               "sg": 31,
               "tankathon": 103,
@@ -8661,7 +8651,7 @@
             }
           },
           "elijahpaige": {
-            "rank": 67,
+            "rank": 66,
             "source_ranks": {
               "sg": 52,
               "tankathon": 40,
@@ -8672,7 +8662,7 @@
             }
           },
           "jacarrius-peak": {
-            "rank": 68,
+            "rank": 67,
             "source_ranks": {
               "sg": 98,
               "tankathon": 96,
@@ -8686,7 +8676,7 @@
             }
           },
           "kenyatta-jackson-jr": {
-            "rank": 69,
+            "rank": 68,
             "source_ranks": {
               "sg": 137,
               "tankathon": 76,
@@ -8699,7 +8689,7 @@
             }
           },
           "bray-hubbard": {
-            "rank": 70,
+            "rank": 69,
             "source_ranks": {
               "sg": 50,
               "tankathon": 87,
@@ -8712,7 +8702,7 @@
             }
           },
           "bryant-wesco-jr": {
-            "rank": 71,
+            "rank": 70,
             "source_ranks": {
               "sg": 78,
               "tankathon": 92,
@@ -8725,7 +8715,7 @@
             }
           },
           "rasheem-biles": {
-            "rank": 72,
+            "rank": 71,
             "source_ranks": {
               "sg": 73,
               "tankathon": 79,
@@ -8737,7 +8727,7 @@
             }
           },
           "damon-wilson-ii": {
-            "rank": 73,
+            "rank": 72,
             "source_ranks": {
               "sg": 201,
               "tankathon": 123,
@@ -8750,7 +8740,7 @@
             }
           },
           "princewill-umanmielen": {
-            "rank": 74,
+            "rank": 73,
             "source_ranks": {
               "sg": 72,
               "tankathon": 47,
@@ -8762,7 +8752,7 @@
             }
           },
           "melvin-siani": {
-            "rank": 75,
+            "rank": 74,
             "source_ranks": {
               "sg": 263,
               "tankathon": 78,
@@ -8774,7 +8764,7 @@
             }
           },
           "quincy-rhodes-jr": {
-            "rank": 76,
+            "rank": 75,
             "source_ranks": {
               "tankathon": 95,
               "drafttek": 82,
@@ -8786,7 +8776,7 @@
             }
           },
           "jordan-ross-lsu": {
-            "rank": 77,
+            "rank": 76,
             "source_ranks": {
               "sg": 136,
               "tankathon": 49,
@@ -8799,7 +8789,7 @@
             }
           },
           "bear-alexander": {
-            "rank": 78,
+            "rank": 77,
             "source_ranks": {
               "sg": 77,
               "tankathon": 94,
@@ -8813,7 +8803,7 @@
             }
           },
           "tonyrojas": {
-            "rank": 79,
+            "rank": 78,
             "source_ranks": {
               "sg": 109,
               "tankathon": 70,
@@ -8825,7 +8815,7 @@
             }
           },
           "anthonyboswell": {
-            "rank": 80,
+            "rank": 79,
             "source_ranks": {
               "sg": 21,
               "tankathon": 63,
@@ -8835,7 +8825,7 @@
             }
           },
           "ryan-wingo": {
-            "rank": 81,
+            "rank": 80,
             "source_ranks": {
               "sg": 107,
               "tankathon": 62,
@@ -8847,7 +8837,7 @@
             }
           },
           "zach-lutmer": {
-            "rank": 82,
+            "rank": 81,
             "source_ranks": {
               "sg": 111,
               "tankathon": 97,
@@ -8859,28 +8849,8 @@
               "cbs": 110
             }
           },
-          "lanorris-sellers": {
-            "rank": 83,
-            "source_ranks": {
-              "sporting": 44,
-              "bucs": 68,
-              "athlon": 44,
-              "rios": 85,
-              "countdown": 64,
-              "cbs": 121
-            }
-          },
-          "julian-sayin": {
-            "rank": 84,
-            "source_ranks": {
-              "sporting": 31,
-              "bucs": 25,
-              "athlon": 46,
-              "cbs": 75
-            }
-          },
           "isaac-brown": {
-            "rank": 85,
+            "rank": 82,
             "source_ranks": {
               "sg": 81,
               "tankathon": 108,
@@ -8892,7 +8862,7 @@
             }
           },
           "audavioncollins": {
-            "rank": 86,
+            "rank": 83,
             "source_ranks": {
               "sg": 92,
               "tankathon": 51,
@@ -8903,7 +8873,7 @@
             }
           },
           "nate-frazier": {
-            "rank": 87,
+            "rank": 84,
             "source_ranks": {
               "sg": 105,
               "tankathon": 122,
@@ -8916,7 +8886,7 @@
             }
           },
           "sebastiancheeks": {
-            "rank": 88,
+            "rank": 85,
             "source_ranks": {
               "sg": 46,
               "tankathon": 59,
@@ -8926,7 +8896,7 @@
             }
           },
           "duce-robinson": {
-            "rank": 89,
+            "rank": 86,
             "source_ranks": {
               "sg": 40,
               "tankathon": 153,
@@ -8937,7 +8907,7 @@
             }
           },
           "niki-prongos": {
-            "rank": 90,
+            "rank": 87,
             "source_ranks": {
               "sg": 225,
               "tankathon": 102,
@@ -8949,7 +8919,7 @@
             }
           },
           "ben-roberts": {
-            "rank": 91,
+            "rank": 88,
             "source_ranks": {
               "sg": 63,
               "tankathon": 150,
@@ -8962,7 +8932,7 @@
             }
           },
           "jacksonharris": {
-            "rank": 92,
+            "rank": 89,
             "source_ranks": {
               "sg": 30,
               "tankathon": 27,
@@ -8970,7 +8940,7 @@
             }
           },
           "jalenmayo": {
-            "rank": 93,
+            "rank": 90,
             "source_ranks": {
               "sg": 134,
               "tankathon": 71,
@@ -8981,7 +8951,7 @@
             }
           },
           "brice-pollock": {
-            "rank": 94,
+            "rank": 91,
             "source_ranks": {
               "sg": 116,
               "tankathon": 104,
@@ -8993,7 +8963,7 @@
             }
           },
           "samsonokunlola": {
-            "rank": 95,
+            "rank": 92,
             "source_ranks": {
               "sg": 298,
               "tankathon": 112,
@@ -9005,7 +8975,7 @@
             }
           },
           "jordan-faison": {
-            "rank": 96,
+            "rank": 93,
             "source_ranks": {
               "sg": 135,
               "tankathon": 130,
@@ -9016,7 +8986,7 @@
             }
           },
           "mark-fletcher-jr": {
-            "rank": 97,
+            "rank": 94,
             "source_ranks": {
               "sg": 125,
               "tankathon": 157,
@@ -9029,7 +8999,7 @@
             }
           },
           "teitumtuioti": {
-            "rank": 98,
+            "rank": 95,
             "source_ranks": {
               "sg": 47,
               "tankathon": 91,
@@ -9037,16 +9007,8 @@
               "countdown": 62
             }
           },
-          "drake-lindsey": {
-            "rank": 99,
-            "source_ranks": {
-              "sporting": 47,
-              "bucs": 44,
-              "athlon": 60
-            }
-          },
           "mario-craver": {
-            "rank": 100,
+            "rank": 96,
             "source_ranks": {
               "sg": 102,
               "tankathon": 89,
@@ -9058,7 +9020,7 @@
             }
           },
           "amarethomas": {
-            "rank": 101,
+            "rank": 97,
             "source_ranks": {
               "sg": 20,
               "tankathon": 83,
@@ -9069,7 +9031,7 @@
             }
           },
           "terrance-carter": {
-            "rank": 102,
+            "rank": 98,
             "source_ranks": {
               "sg": 211,
               "tankathon": 115,
@@ -9080,7 +9042,7 @@
             }
           },
           "juniorsherrill": {
-            "rank": 103,
+            "rank": 99,
             "source_ranks": {
               "sg": 124,
               "tankathon": 64,
@@ -9090,7 +9052,7 @@
             }
           },
           "sahir-west": {
-            "rank": 104,
+            "rank": 100,
             "source_ranks": {
               "sg": 161,
               "tankathon": 93,
@@ -9100,7 +9062,7 @@
             }
           },
           "lukemontgomery": {
-            "rank": 105,
+            "rank": 101,
             "source_ranks": {
               "sg": 71,
               "tankathon": 101,
@@ -9111,7 +9073,7 @@
             }
           },
           "jyairehill": {
-            "rank": 106,
+            "rank": 102,
             "source_ranks": {
               "sg": 156,
               "tankathon": 77,
@@ -9122,7 +9084,7 @@
             }
           },
           "earnestgreene": {
-            "rank": 107,
+            "rank": 103,
             "source_ranks": {
               "tankathon": 100,
               "drafttek": 102,
@@ -9132,7 +9094,7 @@
             }
           },
           "wayshawnparker": {
-            "rank": 108,
+            "rank": 104,
             "source_ranks": {
               "sg": 60,
               "tankathon": 74,
@@ -9142,7 +9104,7 @@
             }
           },
           "iapani-laloulu": {
-            "rank": 109,
+            "rank": 105,
             "source_ranks": {
               "sg": 67,
               "tankathon": 113,
@@ -9154,7 +9116,7 @@
             }
           },
           "pjwilliams": {
-            "rank": 110,
+            "rank": 106,
             "source_ranks": {
               "sg": 266,
               "tankathon": 133,
@@ -9165,7 +9127,7 @@
             }
           },
           "jamari-sharpe": {
-            "rank": 111,
+            "rank": 107,
             "source_ranks": {
               "sg": 69,
               "tankathon": 119,
@@ -9175,7 +9137,7 @@
             }
           },
           "chris-peal": {
-            "rank": 112,
+            "rank": 108,
             "source_ranks": {
               "sg": 117,
               "sporting": 48,
@@ -9185,7 +9147,7 @@
             }
           },
           "ljmartin": {
-            "rank": 113,
+            "rank": 109,
             "source_ranks": {
               "sg": 70,
               "tankathon": 106,
@@ -9195,7 +9157,7 @@
             }
           },
           "omarion-miller": {
-            "rank": 114,
+            "rank": 110,
             "source_ranks": {
               "sg": 187,
               "tankathon": 99,
@@ -9207,7 +9169,7 @@
             }
           },
           "evan-tengesdahl": {
-            "rank": 115,
+            "rank": 111,
             "source_ranks": {
               "sg": 273,
               "tankathon": 105,
@@ -9220,7 +9182,7 @@
             }
           },
           "samleavitt": {
-            "rank": 116,
+            "rank": 112,
             "source_ranks": {
               "sg": 127,
               "tankathon": 143,
@@ -9232,7 +9194,7 @@
             }
           },
           "sammyomosigho": {
-            "rank": 117,
+            "rank": 113,
             "source_ranks": {
               "sg": 35,
               "tankathon": 55,
@@ -9240,7 +9202,7 @@
             }
           },
           "koi-perich": {
-            "rank": 118,
+            "rank": 114,
             "source_ranks": {
               "sg": 140,
               "tankathon": 125,
@@ -9251,7 +9213,7 @@
             }
           },
           "emmanueloyebadejo": {
-            "rank": 119,
+            "rank": 115,
             "source_ranks": {
               "tankathon": 84,
               "drafttek": 126,
@@ -9260,7 +9222,7 @@
             }
           },
           "hollywoodsmothers": {
-            "rank": 120,
+            "rank": 116,
             "source_ranks": {
               "sg": 169,
               "tankathon": 163,
@@ -9270,7 +9232,7 @@
             }
           },
           "raylenwilson": {
-            "rank": 121,
+            "rank": 117,
             "source_ranks": {
               "sg": 56,
               "tankathon": 146,
@@ -9280,7 +9242,7 @@
             }
           },
           "cooperbarkate": {
-            "rank": 122,
+            "rank": 118,
             "source_ranks": {
               "sg": 65,
               "tankathon": 152,
@@ -9288,15 +9250,8 @@
               "athlon": 95
             }
           },
-          "xavier-atkins": {
-            "rank": 123,
-            "source_ranks": {
-              "sporting": 54,
-              "cbs": 54
-            }
-          },
           "cadeuluave": {
-            "rank": 124,
+            "rank": 119,
             "source_ranks": {
               "sg": 292,
               "bucs": 80,
@@ -9306,12 +9261,58 @@
             }
           },
           "johnnestor": {
-            "rank": 125,
+            "rank": 120,
             "source_ranks": {
               "sg": 123,
               "tankathon": 86,
               "drafttek": 80,
               "cbs": 74
+            }
+          },
+          "lawsonluckie": {
+            "rank": 121,
+            "source_ranks": {
+              "bucs": 144,
+              "countdown": 48,
+              "cbs": 65
+            }
+          },
+          "suntarineperkins": {
+            "rank": 122,
+            "source_ranks": {
+              "sg": 209,
+              "tankathon": 131,
+              "drafttek": 95,
+              "sporting": 87,
+              "bucs": 121,
+              "countdown": 126,
+              "cbs": 73
+            }
+          },
+          "domnichols": {
+            "rank": 123,
+            "source_ranks": {
+              "athlon": 97,
+              "cbs": 31
+            }
+          },
+          "kameryncrawford": {
+            "rank": 124,
+            "source_ranks": {
+              "bucs": 129,
+              "rios": 77,
+              "cbs": 60
+            }
+          },
+          "djmckinney": {
+            "rank": 125,
+            "source_ranks": {
+              "sg": 96,
+              "tankathon": 138,
+              "drafttek": 133,
+              "bucs": 88,
+              "rios": 82,
+              "countdown": 136
             }
           }
         }

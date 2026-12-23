@@ -2315,5 +2315,95 @@
     "reviewed_at": "2026-11-09T06:20:26.408507+00:00",
     "evidence_hash": "02ffb5c57c7fa8a91bd68f8904e83bf0b3beb166ce61788d1c609e50b7fd4071",
     "status": "reviewed_summary"
+  },
+  "sebastiancheeks": {
+    "strengths": "Closing burst when the quarterback leaves his spot, and steady pressure on obvious passing downs.",
+    "weaknesses": "A firm outside set slows his path to the quarterback; must hold the edge and shed blocks on runs at him.",
+    "source": {
+      "name": "Scouting Grade Editorial",
+      "url": "https://scoutinggrade.com/2027/players/sebastian-cheeks",
+      "sections": [
+        "How he wins",
+        "What could limit him"
+      ]
+    },
+    "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+    "evidence_hash": "6e2c7622517959745b9029b25c061a759ec27435da3af5570a70bbfa91fef659",
+    "status": "reviewed_summary"
+  },
+  "jacksonharris": {
+    "strengths": "Productive against man coverage, with the deep speed to threaten vertically on ordinary downs.",
+    "weaknesses": "Press corners can disrupt his release on inside routes, and he needs to catch routine throws more consistently.",
+    "source": {
+      "name": "Scouting Grade Editorial",
+      "url": "https://scoutinggrade.com/2027/players/jackson-harris",
+      "sections": [
+        "How he wins",
+        "What could limit him"
+      ]
+    },
+    "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+    "evidence_hash": "6b045b94deed2b915e024a1c0b77b7d5babbd84f14a2a9d41f9bb0213b0fbed9",
+    "status": "reviewed_summary"
+  },
+  "wayshawnparker": {
+    "strengths": "Accelerates sharply out of his cuts, forcing safeties into quick angles, and will step up to meet a blitzer.",
+    "weaknesses": "Can be caught from behind if he waits on a closing inside lane; needs to spot and square up second rushers in protection.",
+    "source": {
+      "name": "Scouting Grade Editorial",
+      "url": "https://scoutinggrade.com/2027/players/wayshawn-parker",
+      "sections": [
+        "How he wins",
+        "What could limit him"
+      ]
+    },
+    "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+    "evidence_hash": "7b5957102630aa63d8dc864f573e5a77369638a25432c8c4e851e4d33e946121",
+    "status": "reviewed_summary"
+  },
+  "sammyomosigho": {
+    "strengths": "Disruptive attacking from the second level, with the range to chase cutbacks and the skills to stay on for passing downs.",
+    "weaknesses": "Rushing against a blocker who sees him coming and carrying tight ends up the seam are still open questions.",
+    "source": {
+      "name": "Scouting Grade Editorial",
+      "url": "https://scoutinggrade.com/2027/players/sammy-omosigho",
+      "sections": [
+        "How he wins",
+        "What could limit him"
+      ]
+    },
+    "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+    "evidence_hash": "a67d51dd33e85d18efc7653d01cd6f8763d707e4fbc6f2f8874c5e34a7fa964d",
+    "status": "reviewed_summary"
+  },
+  "raylenwilson": {
+    "strengths": "Affects the passer on limited rushes and finishes tackles in pursuit.",
+    "weaknesses": "Late-releasing backs can get outside him, and he can overrun the cutback when working across a clean block.",
+    "source": {
+      "name": "Scouting Grade Editorial",
+      "url": "https://scoutinggrade.com/2027/players/raylen-wilson",
+      "sections": [
+        "How he wins",
+        "What could limit him"
+      ]
+    },
+    "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+    "evidence_hash": "a987341d3692a66ade225d9bb698fa6bb97fcc1e79ffef7033cb28fe507479e5",
+    "status": "reviewed_summary"
+  },
+  "johnnestor": {
+    "strengths": "Has the size to crowd big receivers at the catch point, and helps against the run near the line.",
+    "weaknesses": "Can be turned by a convincing vertical stem before an underneath cut; arriving too fast lets runners slip inside.",
+    "source": {
+      "name": "Scouting Grade Editorial",
+      "url": "https://scoutinggrade.com/2027/players/john-nestor",
+      "sections": [
+        "How he wins",
+        "What could limit him"
+      ]
+    },
+    "reviewed_at": "2026-12-23T07:48:18.921355+00:00",
+    "evidence_hash": "173a6a49ef1e68e43babbaf1d33c9a06ffb012299f3ff876116aafafcda43acf",
+    "status": "reviewed_summary"
   }
 }

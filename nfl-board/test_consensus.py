@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import patch
-from consensus import aggregate, identity, fetch_all, editorial_date, parse, SOURCES
+from consensus import aggregate, identity, fetch_all, editorial_date, parse, staying_in_school, SOURCES
 
 class ConsensusTests(unittest.TestCase):
     def sources(self):
@@ -16,6 +16,10 @@ class ConsensusTests(unittest.TestCase):
         self.assertEqual(player['score'],63.5)
         self.assertEqual(player['coverage'],1)
         self.assertEqual(player['best'],1)
+    def test_players_staying_in_school_are_removed_and_replaced(self):
+        rows=aggregate(self.sources(),[],{identity('Player 1','School')})
+        self.assertEqual((len(rows),rows[0]['name'],rows[-1]['name']),(125,'Player 2','Player 126'))
+        self.assertIn(identity('Dante Moore','Oregon'),staying_in_school())
     def test_existing_ids_survive(self):
         rows=aggregate(self.sources(),[dict(id='saved-id',name='Player 1',school='School')])
         self.assertEqual(rows[0]['id'],'saved-id')
