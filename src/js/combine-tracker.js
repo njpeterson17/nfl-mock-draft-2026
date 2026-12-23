@@ -281,10 +281,10 @@ function renderMeasurements() {
                 <td>${player.school}</td>
                 <td>${player.height}</td>
                 <td>${player.weight}</td>
-                <td>${player.hand}"</td>
-                <td>${player.arm}"</td>
-                <td>${player.wingspan}"</td>
-                <td><span class="ras-badge ${rasClass}">${player.ras.toFixed(2)}</span></td>
+                <td>${player.hand != null ? player.hand + '"' : '-'}</td>
+                <td>${player.arm != null ? player.arm + '"' : '-'}</td>
+                <td>${player.wingspan != null ? player.wingspan + '"' : '-'}</td>
+                <td><span class="ras-badge ${rasClass}">${player.ras?.toFixed(2) ?? 'N/A'}</span></td>
                 <td>
                     <div class="action-btns">
                         <button class="action-btn" onclick="showPlayerModal('${player.id}')" title="View Details">
@@ -342,10 +342,10 @@ function filterMeasurements() {
                 <td>${player.school}</td>
                 <td>${player.height}</td>
                 <td>${player.weight}</td>
-                <td>${player.hand}"</td>
-                <td>${player.arm}"</td>
-                <td>${player.wingspan}"</td>
-                <td><span class="ras-badge ${rasClass}">${player.ras.toFixed(2)}</span></td>
+                <td>${player.hand != null ? player.hand + '"' : '-'}</td>
+                <td>${player.arm != null ? player.arm + '"' : '-'}</td>
+                <td>${player.wingspan != null ? player.wingspan + '"' : '-'}</td>
+                <td><span class="ras-badge ${rasClass}">${player.ras?.toFixed(2) ?? 'N/A'}</span></td>
                 <td>
                     <div class="action-btns">
                         <button class="action-btn" onclick="showPlayerModal('${player.id}')" title="View Details">
@@ -496,7 +496,7 @@ function renderDrillRow(player) {
                     ${getGrade(d.bench)}
                 </td>
             ` : ''}
-            <td><span class="ras-badge ${player.ras >= 9.5 ? 'ras-elite' : player.ras >= 8.0 ? 'ras-good' : 'ras-average'}">${player.ras.toFixed(2)}</span></td>
+            <td><span class="ras-badge ${player.ras >= 9.5 ? 'ras-elite' : player.ras >= 8.0 ? 'ras-good' : 'ras-average'}">${player.ras?.toFixed(2) ?? 'N/A'}</span></td>
         </tr>
     `;
 }
@@ -527,7 +527,7 @@ function renderRAS() {
                     </div>
                 </div>
                 <div class="ras-score-display">
-                    <div class="ras-score-value" style="color: ${player.ras >= 9.5 ? '#ffd700' : player.ras >= 8.0 ? '#1fae5b' : '#2f6fe6'}">${player.ras.toFixed(2)}</div>
+                    <div class="ras-score-value" style="color: ${player.ras >= 9.5 ? '#ffd700' : player.ras >= 8.0 ? '#1fae5b' : '#2f6fe6'}">${player.ras?.toFixed(2) ?? 'N/A'}</div>
                     <div class="ras-score-bar">
                         <div class="ras-score-fill" style="width: ${player.ras * 10}%; background: ${scoreColor};"></div>
                     </div>
@@ -582,7 +582,7 @@ function filterRAS() {
                     </div>
                 </div>
                 <div class="ras-score-display">
-                    <div class="ras-score-value" style="color: ${player.ras >= 9.5 ? '#ffd700' : player.ras >= 8.0 ? '#1fae5b' : '#2f6fe6'}">${player.ras.toFixed(2)}</div>
+                    <div class="ras-score-value" style="color: ${player.ras >= 9.5 ? '#ffd700' : player.ras >= 8.0 ? '#1fae5b' : '#2f6fe6'}">${player.ras?.toFixed(2) ?? 'N/A'}</div>
                     <div class="ras-score-bar">
                         <div class="ras-score-fill" style="width: ${player.ras * 10}%; background: ${scoreColor};"></div>
                     </div>
@@ -634,7 +634,7 @@ function renderFreaksList() {
                     <div class="position-school">${player.position} • ${player.school}</div>
                 </div>
                 <div class="freak-ras">
-                    <div class="freak-ras-value">${player.ras.toFixed(2)}</div>
+                    <div class="freak-ras-value">${player.ras?.toFixed(2) ?? 'N/A'}</div>
                     <div class="freak-ras-label">RAS</div>
                 </div>
                 <div class="freak-measurables">
@@ -693,7 +693,7 @@ function renderStockList(elementId, players, direction) {
                 </div>
                 <div class="stock-current-rank">
                     <div class="stock-rank-label">RAS</div>
-                    <div class="stock-rank-value">${player.ras.toFixed(2)}</div>
+                    <div class="stock-rank-value">${player.ras?.toFixed(2) ?? 'N/A'}</div>
                 </div>
             </div>
         `;
@@ -709,6 +709,11 @@ function renderProDays() {
     if (!timeline) return;
 
     const today = new Date('2026-03-01');
+
+    if (!combineData.proDays?.length) {
+        timeline.innerHTML = '<p>No pro day results were recorded.</p>';
+        return;
+    }
 
     timeline.innerHTML = combineData.proDays.map(proday => {
         const prodayDate = new Date('2026-' + proday.date.split(' ')[0] + '-' + proday.date.split(' ')[1]);
@@ -781,7 +786,7 @@ function showPlayerModal(playerId) {
                 <div class="player-modal-meta">${player.position} • ${player.school} • ${player.height} • ${player.weight} lbs</div>
                 <div class="player-modal-badges">
                     <span class="badge position">${player.position}</span>
-                    <span class="badge ras">RAS: ${player.ras.toFixed(2)}</span>
+                    <span class="badge ras">RAS: ${player.ras?.toFixed(2) ?? 'N/A'}</span>
                 </div>
             </div>
         </div>
@@ -824,9 +829,9 @@ function showPlayerModal(playerId) {
                 ${d.forty ? `
                     <tr>
                         <td>40-Yard Dash</td>
-                        <td><strong>${d.forty.result.toFixed(2)}s</strong></td>
+                        <td><strong>${d.forty.result != null ? d.forty.result.toFixed(2) + 's' : '-'}</strong></td>
                         <td>${d.forty.projected}s</td>
-                        <td>${d.forty.percentile}th</td>
+                        <td>${d.forty.percentile != null ? d.forty.percentile + 'th' : '-'}</td>
                         <td>${getGradeBadge(d.forty)}</td>
                     </tr>
                 ` : ''}
@@ -835,7 +840,7 @@ function showPlayerModal(playerId) {
                         <td>Vertical Jump</td>
                         <td><strong>${d.vertical.result}"</strong></td>
                         <td>${d.vertical.projected}"</td>
-                        <td>${d.vertical.percentile}th</td>
+                        <td>${d.vertical.percentile != null ? d.vertical.percentile + 'th' : '-'}</td>
                         <td>${getGradeBadge(d.vertical)}</td>
                     </tr>
                 ` : ''}
@@ -844,25 +849,25 @@ function showPlayerModal(playerId) {
                         <td>Broad Jump</td>
                         <td><strong>${Math.floor(d.broad.result/12)}'${d.broad.result%12}"</strong></td>
                         <td>${Math.floor(d.broad.projected/12)}'${d.broad.projected%12}"</td>
-                        <td>${d.broad.percentile}th</td>
+                        <td>${d.broad.percentile != null ? d.broad.percentile + 'th' : '-'}</td>
                         <td>${getGradeBadge(d.broad)}</td>
                     </tr>
                 ` : ''}
                 ${d.threeCone ? `
                     <tr>
                         <td>3-Cone</td>
-                        <td><strong>${d.threeCone.result.toFixed(2)}s</strong></td>
+                        <td><strong>${d.threeCone.result != null ? d.threeCone.result.toFixed(2) + 's' : '-'}</strong></td>
                         <td>${d.threeCone.projected.toFixed(2)}s</td>
-                        <td>${d.threeCone.percentile}th</td>
+                        <td>${d.threeCone.percentile != null ? d.threeCone.percentile + 'th' : '-'}</td>
                         <td>${getGradeBadge(d.threeCone)}</td>
                     </tr>
                 ` : ''}
                 ${d.shuttle ? `
                     <tr>
                         <td>Shuttle</td>
-                        <td><strong>${d.shuttle.result.toFixed(2)}s</strong></td>
+                        <td><strong>${d.shuttle.result != null ? d.shuttle.result.toFixed(2) + 's' : '-'}</strong></td>
                         <td>${d.shuttle.projected.toFixed(2)}s</td>
-                        <td>${d.shuttle.percentile}th</td>
+                        <td>${d.shuttle.percentile != null ? d.shuttle.percentile + 'th' : '-'}</td>
                         <td>${getGradeBadge(d.shuttle)}</td>
                     </tr>
                 ` : ''}
@@ -871,7 +876,7 @@ function showPlayerModal(playerId) {
                         <td>Bench Press</td>
                         <td><strong>${d.bench.result} reps</strong></td>
                         <td>${d.bench.projected} reps</td>
-                        <td>${d.bench.percentile}th</td>
+                        <td>${d.bench.percentile != null ? d.bench.percentile + 'th' : '-'}</td>
                         <td>${getGradeBadge(d.bench)}</td>
                     </tr>
                 ` : ''}

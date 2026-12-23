@@ -4,6 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Draft Predictor - NFL Mock Draft 2026</title>
+    <link rel="canonical" href="https://nockdraft.lol/pages/ai-draft-predictor.html">
+    <meta property="og:title" content="AI Draft Predictor - NFL Mock Draft 2026">
+    <meta property="og:description" content="AI-powered NFL Draft predictions with probability percentages, confidence scores, and real-time updates.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nockdraft.lol/pages/ai-draft-predictor.html">
+    <meta property="og:image" content="https://nockdraft.lol/images/social/2026.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="description" content="AI-powered NFL Draft predictions with probability percentages, confidence scores, and real-time updates.">
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -1955,8 +1964,8 @@
 
             // Get detailed factor breakdown
             getFactorBreakdown(team, pickNumber, player) {
-                const teamCode = typeof team === 'object' ? team.teamCode : team;
-                const teamData = typeof team === 'object' ? team : draftOrder.find(t => t.teamCode === team);
+                const teamData = typeof team === 'object' ? team : draftOrder.find(t => t.teamCode === team || t.team === team);
+                const teamCode = teamData.teamCode;
                 const teamDraftInfo = teamDraftsData?.find(t => 
                     t.name.toLowerCase().includes(teamData.team.toLowerCase())
                 );

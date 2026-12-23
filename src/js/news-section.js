@@ -35,6 +35,10 @@ function getTrendingArticles() {
         .slice(0, 5);
 }
 
+function formatNumber(num) {
+    return Number(num || 0).toLocaleString('en-US');
+}
+
 // Format date string to readable format
 function formatDate(dateStr) {
     const date = new Date(dateStr + 'T00:00:00');
@@ -45,6 +49,14 @@ function formatDate(dateStr) {
 document.addEventListener('DOMContentLoaded', () => {
     initNewsSection();
 });
+
+// Feed links open an article directly: news.html#article-5
+function openArticleFromHash() {
+    const match = location.hash.match(/^#article-(\d+)$/);
+    if (match && getArticleById(Number(match[1]))) openArticleModal(Number(match[1]));
+}
+window.addEventListener('load', openArticleFromHash);
+window.addEventListener('hashchange', openArticleFromHash);
 
 function initNewsSection() {
     renderFeaturedArticles();
@@ -159,7 +171,7 @@ function loadImage(img) {
         img.classList.add('loaded');
     };
     tempImg.onerror = () => {
-        img.src = 'images/players/placeholder.jpg';
+        img.src = '/images/players/player-placeholder.svg';
         img.classList.remove('loading');
         img.classList.add('loaded');
     };
@@ -231,7 +243,7 @@ function renderFeaturedArticles() {
         html += `
             <article class="featured-card large" onclick="openArticleModal(${article.id})">
                 <div class="featured-image">
-                    <img src="${article.featuredImage}" alt="${article.title}" onerror="this.src='images/players/placeholder.jpg'" loading="eager">
+                    <img src="/${article.featuredImage}" alt="${article.title}" onerror="this.onerror=null;this.src='/images/players/player-placeholder.svg'" loading="eager">
                     <span class="featured-badge ${article.type}">${article.type}</span>
                 </div>
                 <div class="featured-content">
@@ -255,7 +267,7 @@ function renderFeaturedArticles() {
         html += `
             <article class="featured-card" onclick="openArticleModal(${article.id})">
                 <div class="featured-image">
-                    <img src="${article.featuredImage}" alt="${article.title}" onerror="this.src='images/players/placeholder.jpg'" loading="eager">
+                    <img src="/${article.featuredImage}" alt="${article.title}" onerror="this.onerror=null;this.src='/images/players/player-placeholder.svg'" loading="eager">
                     <span class="featured-badge ${article.type}">${article.type}</span>
                 </div>
                 <div class="featured-content">
@@ -383,7 +395,7 @@ function renderArticles() {
             html += `
                 <article class="article-card" onclick="openArticleModal(${article.id})">
                     <div class="article-thumbnail">
-                        <img src="${article.featuredImage}" alt="${article.title}" onerror="this.src='images/players/placeholder.jpg'" loading="lazy">
+                        <img src="/${article.featuredImage}" alt="${article.title}" onerror="this.onerror=null;this.src='/images/players/player-placeholder.svg'" loading="lazy">
                     </div>
                     <div class="article-content">
                         <div class="article-header">
@@ -472,7 +484,11 @@ function renderSidebarWidgets() {
     
     // Hot Takes
     const hotTakesList = document.getElementById('hotTakesList');
-    if (hotTakesList) {
+    if (hotTakesList && typeof hotTakes === 'undefined') {
+        // No data for this widget, so don't show an empty box
+        hotTakesList.parentElement.hidden = true;
+        hotTakesList.parentElement.style.display = 'none';
+    } else if (hotTakesList) {
         hotTakesList.innerHTML = hotTakes.map(take => `
             <div class="hot-take">
                 <p class="hot-take-text">"${take.text}"</p>
@@ -483,7 +499,11 @@ function renderSidebarWidgets() {
     
     // Expert Picks
     const expertPicksList = document.getElementById('expertPicksList');
-    if (expertPicksList) {
+    if (expertPicksList && typeof expertPicks === 'undefined') {
+        // No data for this widget, so don't show an empty box
+        expertPicksList.parentElement.hidden = true;
+        expertPicksList.parentElement.style.display = 'none';
+    } else if (expertPicksList) {
         expertPicksList.innerHTML = expertPicks.map(pick => `
             <div class="expert-pick">
                 <div class="expert-avatar">${pick.initials}</div>
@@ -608,7 +628,7 @@ function openArticleModal(articleId) {
             </div>
         </div>
         <div class="modal-image">
-            <img src="${article.featuredImage}" alt="${article.title}" onerror="this.src='images/players/placeholder.jpg'">
+            <img src="/${article.featuredImage}" alt="${article.title}" onerror="this.onerror=null;this.src='/images/players/player-placeholder.svg'">
         </div>
         <div class="modal-text">
             ${article.content}

@@ -1,200 +1,228 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>NFL Draft Central - Latest News &amp; Analysis</title>
-        <link>https://yourdomain.com/news.html</link>
-        <description>Your source for NFL Draft news, prospect analysis, breaking news, and trade rumors. Stay updated on the 2026 NFL Draft with expert analysis.</description>
+        <title>NockDraft</title>
+        <link>https://nockdraft.lol/</link>
+        <description>2027 NFL and NBA draft board updates, plus the 2026 NFL draft archive.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 05 Feb 2026 12:00:00 GMT</lastBuildDate>
-        <atom:link href="https://yourdomain.com/rss.xml" rel="self" type="application/rss+xml"/>
-        <image>
-            <url>https://yourdomain.com/images/logo.png</url>
-            <title>NFL Draft Central</title>
-            <link>https://yourdomain.com/news.html</link>
-        </image>
-        
+        <lastBuildDate>Wed, 23 Dec 2026 12:00:00 GMT</lastBuildDate>
+        <atom:link href="https://nockdraft.lol/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title>Fernando Mendoza Officially Declares for 2026 NFL Draft</title>
-            <link>https://yourdomain.com/news.html#article-1</link>
-            <guid isPermaLink="false">article-1</guid>
-            <pubDate>Mon, 20 Jan 2026 08:00:00 GMT</pubDate>
-            <category>News</category>
-            <category>QB</category>
-            <category>Indiana</category>
-            <author>Nick B.</author>
-            <description>Heisman Trophy winner and Indiana quarterback Fernando Mendoza announces his decision to enter the NFL Draft, ending speculation about his future.</description>
-            <content:encoded><![CDATA[
-                <p>Indiana quarterback Fernando Mendoza, the 2025 Heisman Trophy winner and architect of one of the most remarkable turnarounds in college football history, has officially declared for the 2026 NFL Draft.</p>
-                <p>Mendoza's decision was widely expected after leading the Hoosiers to the Big Ten Championship and a berth in the College Football Playoff. He threw for 4,283 yards, 41 touchdowns, and just 8 interceptions while completing 72.3% of his passes.</p>
-                <p>The 6'5", 225-pound signal-caller is the consensus top prospect in this year's draft class and is expected to be the first overall selection by the Las Vegas Raiders.</p>
-            ]]></content:encoded>
+            <title>2027 NFL and NBA boards updated</title>
+            <link>https://nockdraft.lol/</link>
+            <guid isPermaLink="false">boards-2026-12-23</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <description>Both 2027 consensus boards are refreshed with the latest publisher rankings.</description>
         </item>
-        
         <item>
-            <title>Is Arvell Reese the Best Defensive Prospect Since Micah Parsons?</title>
-            <link>https://yourdomain.com/news.html#article-2</link>
-            <guid isPermaLink="false">article-2</guid>
-            <pubDate>Sat, 01 Feb 2026 10:00:00 GMT</pubDate>
-            <category>Analysis</category>
-            <category>LB</category>
-            <category>Ohio State</category>
-            <author>Draft Analyst</author>
-            <description>Breaking down what makes the Ohio State linebacker special and why scouts are comparing him to the Cowboys superstar.</description>
-            <content:encoded><![CDATA[
-                <p>When Ohio State linebacker Arvell Reese declared for the 2026 NFL Draft, it set off a wave of excitement throughout the scouting community. The junior's combination of size, speed, and instinct has drawn comparisons to some of the best defensive players to come out of college in recent memory.</p>
-                <p>Reese's production backs up the measurables. In 2025, he recorded 94 tackles, 12.5 sacks, 3 interceptions, and 2 forced fumbles.</p>
-                <p>The comparison to Micah Parsons isn't made lightly. Like Parsons, Reese played multiple positions in college, lining up as an edge rusher, off-ball linebacker, and even slot corner.</p>
-            ]]></content:encoded>
+            <title>NockDraft is now a 2027 draft hub</title>
+            <link>https://nockdraft.lol/</link>
+            <guid isPermaLink="false">hub-2026-09-27</guid>
+            <pubDate>Sun, 27 Sep 2026 12:00:00 GMT</pubDate>
+            <description>The front page now covers the 2027 NFL and NBA drafts. The 2026 mock draft moved to /2026/.</description>
         </item>
-        
         <item>
-            <title>Jeremiyah Love Stock Rising After Pro Day Performance</title>
-            <link>https://yourdomain.com/news.html#article-3</link>
-            <guid isPermaLink="false">article-3</guid>
-            <pubDate>Thu, 05 Feb 2026 14:00:00 GMT</pubDate>
-            <category>Rumors</category>
-            <category>RB</category>
-            <category>Notre Dame</category>
-            <author>Nick B.</author>
-            <description>Notre Dame running back showed elite athleticism at his pro day, running a 4.42 40-yard dash and posting a 38-inch vertical jump.</description>
-            <content:encoded><![CDATA[
-                <p>Notre Dame running back Jeremiyah Love may have cemented himself as the RB1 of the 2026 draft class with an outstanding pro day performance Wednesday.</p>
-                <p>Love, who measured 5'11" and 205 pounds, ran an official 4.42-second 40-yard dash and posted a 38-inch vertical jump - numbers that would have ranked among the best at the position had he run them at the Combine.</p>
-                <p>The performance has reportedly caught the attention of several teams with first-round picks, including the New York Jets at No. 2 and the Cleveland Browns at No. 6.</p>
-            ]]></content:encoded>
+            <title>Play Two-Minute Drill</title>
+            <link>https://nockdraft.lol/game/</link>
+            <guid isPermaLink="false">game-2026-09-26</guid>
+            <pubDate>Sat, 26 Sep 2026 12:00:00 GMT</pubDate>
+            <description>A free arcade football game: score as much as you can with 2:00 left.</description>
         </item>
-        
         <item>
-            <title>NFL Combine 2026: Top Prospects Announced</title>
-            <link>https://yourdomain.com/news.html#article-4</link>
-            <guid isPermaLink="false">article-4</guid>
-            <pubDate>Tue, 03 Feb 2026 09:00:00 GMT</pubDate>
-            <category>News</category>
-            <category>NFL Combine</category>
-            <category>Indianapolis</category>
-            <author>Staff Writer</author>
-            <description>The NFL has released the full list of 324 invited players for the 2026 NFL Scouting Combine in Indianapolis.</description>
-            <content:encoded><![CDATA[
-                <p>The NFL announced today the 324 players invited to participate in the 2026 NFL Scouting Combine, which will be held February 27 through March 8 at Lucas Oil Stadium in Indianapolis.</p>
-                <p>Headliners include Heisman winner Fernando Mendoza (QB, Indiana), edge rusher Rueben Bain Jr. (Miami), offensive tackle Francis Mauigoa (Miami), and cornerback Jermod McCoy (Tennessee).</p>
-                <p>The event will follow its traditional format, with on-field workouts beginning March 1.</p>
-            ]]></content:encoded>
+            <title>Daniel Brunskill Declares NFL Draft "Wide Open" in Latest Podcast</title>
+            <link>https://nockdraft.lol/pages/news.html#article-28</link>
+            <guid isPermaLink="false">article-28</guid>
+            <pubDate>Wed, 15 Apr 2026 12:00:00 GMT</pubDate>
+            <description>The Athletic's draft analyst says 2026 is the most unpredictable draft in years, with no consensus picks after #1 overall.</description>
         </item>
-        
         <item>
-            <title>Mock Draft 4.0: Post-Combine Shakeups</title>
-            <link>https://yourdomain.com/news.html#article-5</link>
+            <title>Saints Need Weapons: Should They Go WR or TE at #8?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-27</link>
+            <guid isPermaLink="false">article-27</guid>
+            <pubDate>Fri, 10 Apr 2026 12:00:00 GMT</pubDate>
+            <description>New Orleans has the 8th pick and desperately needs offensive weapons for Derek Carr. Breaking down whether they should target a receiver or tight end.</description>
+        </item>
+        <item>
+            <title>Broncos Exploring Trade for Second First-Round Pick?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-24</link>
+            <guid isPermaLink="false">article-24</guid>
+            <pubDate>Sun, 05 Apr 2026 12:00:00 GMT</pubDate>
+            <description>Denver has two second-round picks and is reportedly trying to package them to move into the late first round for a wide receiver.</description>
+        </item>
+        <item>
+            <title>Jeremiyah Love Runs 4.39 Forty at Notre Dame Pro Day</title>
+            <link>https://nockdraft.lol/pages/news.html#article-23</link>
+            <guid isPermaLink="false">article-23</guid>
+            <pubDate>Thu, 19 Mar 2026 12:00:00 GMT</pubDate>
+            <description>The Notre Dame running back blazed a 4.39 40-yard dash at his Pro Day, cementing his status as the RB1 and potentially a top-10 pick.</description>
+        </item>
+        <item>
+            <title>Indiana Pro Day: Mendoza Shines, 40-Time Irrelevant</title>
+            <link>https://nockdraft.lol/pages/news.html#article-18</link>
+            <guid isPermaLink="false">article-18</guid>
+            <pubDate>Wed, 18 Mar 2026 12:00:00 GMT</pubDate>
+            <description>Fernando Mendoza completed 62 of 65 passes at Indiana's Pro Day, wowing scouts with accuracy and arm talent. All 32 teams in attendance.</description>
+        </item>
+        <item>
+            <title>2026 vs 2017: Comparing Weak Offensive Line Classes</title>
+            <link>https://nockdraft.lol/pages/news.html#article-25</link>
+            <guid isPermaLink="false">article-25</guid>
+            <pubDate>Sun, 15 Mar 2026 12:00:00 GMT</pubDate>
+            <description>The 2017 draft had no elite OL prospects, and teams reached out of desperation. Is 2026 heading down the same path?</description>
+        </item>
+        <item>
+            <title>Comparing 2026 to 2020: Is This WR Class the Next Great One?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-22</link>
+            <guid isPermaLink="false">article-22</guid>
+            <pubDate>Thu, 12 Mar 2026 12:00:00 GMT</pubDate>
+            <description>The 2020 draft featured CeeDee Lamb, Justin Jefferson, and Jerry Jeudy. Could 2026's receiver class reach similar heights?</description>
+        </item>
+        <item>
+            <title>Character Concerns: Which Top Prospects Have Off-Field Red Flags?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-21</link>
+            <guid isPermaLink="false">article-21</guid>
+            <pubDate>Tue, 10 Mar 2026 12:00:00 GMT</pubDate>
+            <description>Several 2026 draft prospects are dealing with character questions ranging from minor immaturity to serious legal issues. Breaking down who's at risk of sliding.</description>
+        </item>
+        <item>
+            <title>INJURY ALERT: Jordyn Tyson's Shoulder Raises Red Flags</title>
+            <link>https://nockdraft.lol/pages/news.html#article-19</link>
+            <guid isPermaLink="false">article-19</guid>
+            <pubDate>Thu, 05 Mar 2026 12:00:00 GMT</pubDate>
+            <description>Arizona State WR Jordyn Tyson underwent MRI on his left shoulder after combine medical exams revealed structural concerns. Multiple teams downgrading his draft grade.</description>
+        </item>
+        <item>
+            <title>Caleb Downs Runs 4.42 Forty, Solidifies Top-15 Status</title>
+            <link>https://nockdraft.lol/pages/news.html#article-26</link>
+            <guid isPermaLink="false">article-26</guid>
+            <pubDate>Mon, 02 Mar 2026 12:00:00 GMT</pubDate>
+            <description>The Ohio State safety blazed a 4.42 40-yard dash at the combine, confirming his status as the S1 and a potential top-15 pick.</description>
+        </item>
+        <item>
+            <title>Mel Kiper's Latest Mock: Surprises in Top 10</title>
+            <link>https://nockdraft.lol/pages/news.html#article-15</link>
+            <guid isPermaLink="false">article-15</guid>
+            <pubDate>Sat, 28 Feb 2026 12:00:00 GMT</pubDate>
+            <description>ESPN's Mel Kiper Jr. released his post-combine mock draft with several shocking picks, including a QB going #3 to Carolina and a trade in the top 5.</description>
+        </item>
+        <item>
+            <title>BREAKING: Fernando Mendoza Measures 6'4.5", 228 lbs at Combine</title>
+            <link>https://nockdraft.lol/pages/news.html#article-11</link>
+            <guid isPermaLink="false">article-11</guid>
+            <pubDate>Fri, 27 Feb 2026 12:00:00 GMT</pubDate>
+            <description>Indiana QB Fernando Mendoza's official combine measurements are in. The projected top pick checked in slightly under his listed height but with ideal weight and hand size.</description>
+        </item>
+        <item>
+            <title>Cowboys Eyeing Offensive Line After Martin Retirement?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-20</link>
+            <guid isPermaLink="false">article-20</guid>
+            <pubDate>Sun, 08 Feb 2026 12:00:00 GMT</pubDate>
+            <description>With Zack Martin retiring, the Dallas Cowboys need to address their offensive line. Could they trade up in Round 1 for Francis Mauigoa or Spencer Fano?</description>
+        </item>
+        <item>
+            <title>Jets Offensive Line Crisis: Must Address at Pick #2</title>
+            <link>https://nockdraft.lol/pages/news.html#article-13</link>
+            <guid isPermaLink="false">article-13</guid>
+            <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
+            <description>The New York Jets have the NFL's worst offensive line and the 2nd overall pick. Can they find a franchise tackle in a weak OL class?</description>
+        </item>
+        <item>
+            <title>TRADE RUMORS: Giants Eyeing Move Up for QB?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-16</link>
+            <guid isPermaLink="false">article-16</guid>
+            <pubDate>Sat, 07 Feb 2026 12:00:00 GMT</pubDate>
+            <description>Multiple reports suggest the New York Giants are exploring trade packages to move up from #6 for a quarterback. Could they leap the Jets to land Fernando Mendoza?</description>
+        </item>
+        <item>
+            <title>Raiders QB Desperate: Why Fernando Mendoza is the Perfect Fit</title>
+            <link>https://nockdraft.lol/pages/news.html#article-12</link>
+            <guid isPermaLink="false">article-12</guid>
+            <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
+            <description>Las Vegas needs a franchise quarterback, and the No. 1 pick gives them the perfect opportunity. Breaking down why Mendoza is the ideal building block for the Raiders.</description>
+        </item>
+        <item>
+            <title>WR Class Deep Dive: Why 2026 Could See 7+ First Round Receivers</title>
+            <link>https://nockdraft.lol/pages/news.html#article-14</link>
+            <guid isPermaLink="false">article-14</guid>
+            <pubDate>Fri, 06 Feb 2026 12:00:00 GMT</pubDate>
+            <description>The 2026 wide receiver class has elite depth. From Carnell Tate to Tetairoa McMillan to Dillon Bell, this could be a historic year for pass catchers.</description>
+        </item>
+        <item>
+            <title>Senior Bowl Week: Standouts from Mobile</title>
+            <link>https://nockdraft.lol/pages/news.html#article-5</link>
             <guid isPermaLink="false">article-5</guid>
-            <pubDate>Wed, 04 Feb 2026 11:00:00 GMT</pubDate>
-            <category>Mock Draft</category>
-            <category>First Round</category>
-            <category>Combine</category>
-            <author>Nick B.</author>
-            <description>Our latest projection after the NFL Combine, with big movers and shakers throughout the first round.</description>
-            <content:encoded><![CDATA[
-                <p>The NFL Combine always shakes up draft boards, and this year was no exception. Here's our latest look at how the first round might shake out:</p>
-                <p><strong>1. Las Vegas Raiders - Fernando Mendoza, QB, Indiana</strong></p>
-                <p>The Raiders need a franchise quarterback, and Mendoza is the clear QB1.</p>
-                <p><strong>2. New York Jets - Ty Simpson, QB, Alabama</strong></p>
-                <p>The Jets go quarterback for the second straight year.</p>
-                <p>Check out the full mock draft for all 32 first-round picks.</p>
-            ]]></content:encoded>
-        </item>
-        
-        <item>
-            <title>2026 Running Back Rankings: A Deep Dive</title>
-            <link>https://yourdomain.com/news.html#article-6</link>
-            <guid isPermaLink="false">article-6</guid>
-            <pubDate>Mon, 02 Feb 2026 13:00:00 GMT</pubDate>
-            <category>Analysis</category>
-            <category>RB</category>
-            <category>Rankings</category>
-            <author>Draft Analyst</author>
-            <description>Breaking down the top running back prospects in the 2026 draft class, from first-round talents to late-round sleepers.</description>
-            <content:encoded><![CDATA[
-                <p>The 2026 running back class is considered one of the deepest in recent memory. Here's our comprehensive breakdown:</p>
-                <p><strong>Tier 1: First Round Talents</strong></p>
-                <p>1. Jeremiyah Love, Notre Dame</p>
-                <p>2. Omarion Hampton, North Carolina</p>
-                <p>3. Treveyon Henderson, Ohio State</p>
-                <p><strong>Tier 2: Day 2 Targets</strong></p>
-                <p>4. Kaleb Johnson, Iowa</p>
-                <p>5. CJ Allen, Georgia</p>
-            ]]></content:encoded>
-        </item>
-        
-        <item>
-            <title>Scout: Arvell Reese is "Best Defensive Player in This Class"</title>
-            <link>https://yourdomain.com/news.html#article-7</link>
-            <guid isPermaLink="false">article-7</guid>
-            <pubDate>Thu, 05 Feb 2026 16:00:00 GMT</pubDate>
-            <category>Rumors</category>
-            <category>LB</category>
-            <category>Ohio State</category>
-            <author>Nick B.</author>
-            <description>An anonymous NFC scout shared their thoughts on the Ohio State linebacker, saying he compares favorably to past top-5 picks.</description>
-            <content:encoded><![CDATA[
-                <p>Multiple scouts and executives have praised the junior's tape, but one NFC area scout didn't hold back when asked about Reese's ceiling.</p>
-                <p>"He's the best defensive player in this class, and it's not particularly close," the scout said. "I haven't seen a linebacker with his combination of size, speed, and instincts since Micah Parsons."</p>
-                <p>Reese is currently projected as a top-5 pick, with several teams reportedly very interested.</p>
-            ]]></content:encoded>
-        </item>
-        
-        <item>
-            <title>Big Board Update: Top 100 Prospects Post-Combine</title>
-            <link>https://yourdomain.com/news.html#article-8</link>
-            <guid isPermaLink="false">article-8</guid>
             <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
-            <category>News</category>
-            <category>Big Board</category>
-            <category>Rankings</category>
-            <author>Staff Writer</author>
-            <description>Our comprehensive ranking of the top 100 prospects in the 2026 NFL Draft after the combine.</description>
-            <content:encoded><![CDATA[
-                <p>The NFL Combine is in the books, and draft boards across the league are being updated. Here's our comprehensive ranking of the top 100 prospects:</p>
-                <p><strong>Top 10:</strong></p>
-                <p>1. Fernando Mendoza, QB, Indiana</p>
-                <p>2. Arvell Reese, LB, Ohio State</p>
-                <p>3. Francis Mauigoa, OT, Miami</p>
-                <p>4. Rueben Bain Jr., EDGE, Miami</p>
-                <p>5. Carnell Tate, WR, Ohio State</p>
-                <p>See the full top 100 rankings on our Big Board page.</p>
-            ]]></content:encoded>
+            <description>The 2026 Reese's Senior Bowl wrapped up with several prospects boosting their stock. Here are the biggest winners from the week of practice and the game.</description>
         </item>
-        
         <item>
-            <title>Why the Raiders Must Take Mendoza at No. 1</title>
-            <link>https://yourdomain.com/news.html#article-9</link>
-            <guid isPermaLink="false">article-9</guid>
-            <pubDate>Wed, 04 Feb 2026 15:00:00 GMT</pubDate>
-            <category>Opinion</category>
-            <category>QB</category>
-            <category>Raiders</category>
-            <author>Nick B.</author>
-            <description>An opinion piece on why Las Vegas cannot afford to pass on the Heisman winner with the first overall pick.</description>
-            <content:encoded><![CDATA[
-                <p>The Las Vegas Raiders have the first overall pick in the 2026 NFL Draft for the first time in franchise history. And there's only one right answer: Fernando Mendoza.</p>
-                <p>The Raiders' quarterback room is arguably the worst in football. They don't have a single player under contract who should be starting in the NFL next season.</p>
-                <p>Mendoza isn't just the best quarterback in this class; he's one of the best prospects to come out in the last decade. His 72.3% completion percentage is the highest ever for a Heisman winner.</p>
-            ]]></content:encoded>
-        </item>
-        
-        <item>
-            <title>Film Room: Breaking Down Rueben Bain Jr.'s Tape</title>
-            <link>https://yourdomain.com/news.html#article-10</link>
+            <title>NFL Combine Preview: What to Watch in Indianapolis</title>
+            <link>https://nockdraft.lol/pages/news.html#article-10</link>
             <guid isPermaLink="false">article-10</guid>
-            <pubDate>Tue, 03 Feb 2026 14:00:00 GMT</pubDate>
-            <category>Video</category>
-            <category>EDGE</category>
-            <category>Miami</category>
-            <author>Film Room Staff</author>
-            <description>Scouting report and film analysis of Miami edge rusher Rueben Bain Jr., projected top-10 pick.</description>
-            <content:encoded><![CDATA[
-                <p>In the latest edition of our Film Room series, we break down Miami edge rusher Rueben Bain Jr., one of the most productive pass rushers in college football last season.</p>
-                <p>Bain recorded 11.5 sacks and 18.5 tackles for loss in 2025, earning First-Team All-ACC honors.</p>
-                <p>Bain's first-step quickness is elite. He consistently beats offensive tackles off the snap, forcing them into recovery mode immediately.</p>
-                <p>Current projection: Top 10 pick.</p>
-            ]]></content:encoded>
+            <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
+            <description>The 2026 NFL Combine begins February 26. Here are the key storylines, measurements to monitor, and which prospects have the most at stake.</description>
+        </item>
+        <item>
+            <title>Is Arvell Reese the Next Micah Parsons?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-17</link>
+            <guid isPermaLink="false">article-17</guid>
+            <pubDate>Thu, 05 Feb 2026 12:00:00 GMT</pubDate>
+            <description>The Ohio State linebacker is drawing comparisons to the Cowboys' All-Pro. Breaking down the similarities, differences, and whether Reese can live up to the hype.</description>
+        </item>
+        <item>
+            <title>Edge Rushers: Is This the Best Class in Years?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-8</link>
+            <guid isPermaLink="false">article-8</guid>
+            <pubDate>Wed, 04 Feb 2026 12:00:00 GMT</pubDate>
+            <description>Rueben Bain Jr., David Bailey, and a deep group of pass rushers make the 2026 edge class one of the most talented in recent memory.</description>
+        </item>
+        <item>
+            <title>QB Battle: How Do the Top Quarterbacks Stack Up?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-4</link>
+            <guid isPermaLink="false">article-4</guid>
+            <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
+            <description>A detailed breakdown of the top quarterback prospects in the 2026 draft class, comparing Fernando Mendoza, Ty Simpson, Drew Allar, and Carson Beck.</description>
+        </item>
+        <item>
+            <title>Wide Receiver Breakdown: Tate vs Tyson vs Lemon</title>
+            <link>https://nockdraft.lol/pages/news.html#article-9</link>
+            <guid isPermaLink="false">article-9</guid>
+            <pubDate>Tue, 03 Feb 2026 12:00:00 GMT</pubDate>
+            <description>Carnell Tate, Jordyn Tyson, and Makai Lemon are competing to be the first wide receiver off the board. Here's how they compare.</description>
+        </item>
+        <item>
+            <title>Linebacker Class Deep Dive: Ohio State Trio Leads the Way</title>
+            <link>https://nockdraft.lol/pages/news.html#article-6</link>
+            <guid isPermaLink="false">article-6</guid>
+            <pubDate>Mon, 02 Feb 2026 12:00:00 GMT</pubDate>
+            <description>Arvell Reese, Sonny Styles, and CJ Allen headline one of the best linebacker classes in recent years. Plus analysis of the rest of the position group.</description>
+        </item>
+        <item>
+            <title>NFL Combine Invite List Released: Who's In and Who's Out?</title>
+            <link>https://nockdraft.lol/pages/news.html#article-3</link>
+            <guid isPermaLink="false">article-3</guid>
+            <pubDate>Sun, 01 Feb 2026 12:00:00 GMT</pubDate>
+            <description>The full list of 329 prospects invited to the 2026 NFL Scouting Combine in Indianapolis has been announced. Notable snubs include several productive Group of Five players.</description>
+        </item>
+        <item>
+            <title>2026 NFL Draft Order Set: Raiders Hold First Overall Pick</title>
+            <link>https://nockdraft.lol/pages/news.html#article-7</link>
+            <guid isPermaLink="false">article-7</guid>
+            <pubDate>Wed, 28 Jan 2026 12:00:00 GMT</pubDate>
+            <description>The Las Vegas Raiders officially hold the first overall pick in the 2026 NFL Draft after finishing with the league's worst record. Here is the complete Round 1 order.</description>
+        </item>
+        <item>
+            <title>2026 NFL Draft Class Overview: Strengths and Weaknesses</title>
+            <link>https://nockdraft.lol/pages/news.html#article-2</link>
+            <guid isPermaLink="false">article-2</guid>
+            <pubDate>Sun, 25 Jan 2026 12:00:00 GMT</pubDate>
+            <description>Breaking down the positional groups in the 2026 draft class. Quarterbacks and edge rushers headline a talented group, while offensive tackle depth remains a concern.</description>
+        </item>
+        <item>
+            <title>Top 2026 NFL Draft Prospects Officially Declare</title>
+            <link>https://nockdraft.lol/pages/news.html#article-1</link>
+            <guid isPermaLink="false">article-1</guid>
+            <pubDate>Tue, 20 Jan 2026 12:00:00 GMT</pubDate>
+            <description>The deadline for underclassmen to declare for the 2026 NFL Draft has passed. Top prospects including Fernando Mendoza, Arvell Reese, and Jeremiyah Love headline the class.</description>
         </item>
     </channel>
 </rss>

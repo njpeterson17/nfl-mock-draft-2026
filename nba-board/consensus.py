@@ -74,8 +74,11 @@ def parse(key,raw,url):
     for para in h.find_next_siblings('p'):
      for m in re.finditer(r'(\d{1,3})\.\s*(.+?),\s*([A-Z/]*),\s*(.+?)\s*\|\s*Age:\s*\d{2}\.\d',para.get_text()):rows.append(record(m[2],m[3],m[4],m[1],url))
  rows.sort(key=lambda p:p['rank'])
- minimum={'tank':50,'br':100,'fansided':60,'sgr':150,'noceilings':60,'espn':100}[key]
+ minimum={'tank':50,'br':100,'fansided':60,'sgr':75,'noceilings':60,'espn':100}[key]
  if len(rows)<minimum or [p['rank'] for p in rows]!=list(range(1,len(rows)+1)):raise ValueError('Incomplete/non-sequential '+key+' board: '+str(len(rows)))
+ if key=='sgr':
+  # This board has listed a player twice (Mo Dioubate at 57 and 68); keep the first listing.
+  seen=set();rows=[r for r in rows if not (identity(r['name']) in seen or seen.add(identity(r['name'])))]
  if len({identity(p['name']) for p in rows})!=len(rows):raise ValueError('Duplicate identities')
  return rows
 

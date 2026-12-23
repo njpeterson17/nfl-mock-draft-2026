@@ -12,7 +12,7 @@ const SocialShareManager = {
     config: {
         siteName: '2026 NFL Mock Draft',
         siteUrl: window.location.origin + window.location.pathname,
-        defaultImage: 'images/social-preview-default.jpg',
+        defaultImage: 'https://nockdraft.lol/images/social/2026.jpg',
         twitterHandle: '@nflmockdraft2026',
         hashtags: ['#NFLMockDraft', '#2026NFLDraft', '#NFLDraft', '#MockDraft', '#NFL']
     },

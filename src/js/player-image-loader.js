@@ -11,7 +11,7 @@ class PlayerImageLoader {
         
         // Configuration
         this.config = {
-            placeholderImage: 'images/players/placeholder.jpg',
+            placeholderImage: '/images/players/player-placeholder.svg',
             cacheExpiry: 7 * 24 * 60 * 60 * 1000, // 7 days
             lazyLoadOffset: '100px',
             retryAttempts: 2,

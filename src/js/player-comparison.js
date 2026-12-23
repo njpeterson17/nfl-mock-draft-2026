@@ -379,7 +379,7 @@ function renderComparisonView() {
                         <div class="comparison-player-photo">
                             <img src="images/players/${player.name.toLowerCase().replace(/\s+/g, '-')}.jpg" 
                                  alt="${player.name}"
-                                 onerror="this.src='images/players/placeholder.jpg'">
+                                 onerror="this.onerror=null;this.src='/images/players/player-placeholder.svg'">
                             <div class="comparison-rank">#${player.rank}</div>
                         </div>
                         <h3 class="comparison-player-name">${player.name}</h3>
